@@ -33,5 +33,3 @@ M.S. Data Science, New York University (2025–2027) · B.S. Mathematics (CS spe
 ## Skills
 
 Python, C++, TypeScript, SQL · PyTorch, FSDP/DDP, NVIDIA NeMo, vLLM, Hugging Face · FastAPI, Docker, Kubernetes, AWS, PostgreSQL · RAG, tool calling, LLM-as-judge evaluation
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=jiaxuan030331&show_icons=true&hide_rank=true&card_width=420)
