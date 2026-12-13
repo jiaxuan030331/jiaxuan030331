@@ -6,6 +6,15 @@ M.S. Data Science, New York University (2025–2027) · B.S. Mathematics (CS spe
 
 [Resume](Resume_Jiaxuan_Huang.pdf) · jiaxuanhuang2003@gmail.com · [LinkedIn](https://www.linkedin.com/in/jiaxuan-huang-8b0b28382/)
 
+## Open Source
+
+**[SGLang-Omni](https://github.com/sgl-project/sglang-omni)** (sgl-project; multimodal / speech serving runtime) — external contributor, Nov 2026 – present. All numbers below are from a single RTX 4090 (24 GB); details and raw results are in each PR.
+
+- **[#5222](https://github.com/sgl-project/sglang-omni/pull/5222) · merged** — Qwen3-ASR realtime transcription: reuse completed 8 s windows across refreshes. Streaming audio is split into one multimodal item per full encoder window, keyed by a hash of its mel features, so the existing radix KV prefix cache and encoder cache hit between refreshes without session state. 42% fewer new prefill tokens; final latency 236 → 142 ms mean at 64 concurrent sessions (52 → 50 ms at 1 session); WER within 0.2 points of main.
+- **[#4998](https://github.com/sgl-project/sglang-omni/pull/4998) · merged** — Speculative decoding: when the KV pool (rather than the model context) capped a request, the scheduler did not leave the 16-token draft reserve and the request was rejected. On the long-audio benchmark with the 24 GB profile: 0/20 → 20/20 requests served.
+- **[#5228](https://github.com/sgl-project/sglang-omni/pull/5228) · open** — Fun-ASR realtime: the transcript prefix was counted twice against the context, so sessions were rejected after about 20 s of continuous speech.
+- **[#4064](https://github.com/sgl-project/sglang-omni/issues/4064) · issue** — Benchmark report: what audio lengths MOSS-Transcribe-Diarize can serve on a 24 GB GPU, including an out-of-memory failure traced to allocator fragmentation in the audio encoder.
+
 ## Experience
 
 - **Samsung Research America** — ML Research Intern, AI Lab (2026)
@@ -32,4 +41,4 @@ M.S. Data Science, New York University (2025–2027) · B.S. Mathematics (CS spe
 
 ## Skills
 
-Python, C++, TypeScript, SQL · PyTorch, FSDP/DDP, NVIDIA NeMo, vLLM, Hugging Face · FastAPI, Docker, Kubernetes, AWS, PostgreSQL · RAG, tool calling, LLM-as-judge evaluation
+Python, C++, TypeScript, SQL · PyTorch, FSDP/DDP, NVIDIA NeMo, vLLM, SGLang, Hugging Face · FastAPI, Docker, Kubernetes, AWS, PostgreSQL · RAG, tool calling, LLM-as-judge evaluation
