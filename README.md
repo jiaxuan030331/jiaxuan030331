@@ -6,9 +6,11 @@ M.S. Data Science, New York University (2025–2027) · B.S. Mathematics (CS spe
 
 [Resume](Resume_Jiaxuan_Huang.pdf) · jiaxuanhuang2003@gmail.com · [LinkedIn](https://www.linkedin.com/in/jiaxuan-huang-8b0b28382/)
 
-## Open Source
+## Open Source · SGLang
 
-Recent pull requests and issues in other projects (updated automatically):
+Contributing to [SGLang-Omni](https://github.com/sgl-project/sglang-omni), SGLang's multimodal / speech serving runtime, since Nov 2026. So far: KV-cache reuse across realtime ASR refreshes and a scheduler fix for speculative decoding (both merged), plus streaming-ASR bug fixes and 24 GB GPU benchmarking.
+
+Recent pull requests and issues (updated automatically):
 
 <!-- activity:start -->
 - PR · open · [sgl-project/sglang-omni#5228](https://github.com/sgl-project/sglang-omni/pull/5228) — [ASR Streaming][Fun-ASR] Fit realtime refreshes into the context instead of rejecting segments past ~20 s
