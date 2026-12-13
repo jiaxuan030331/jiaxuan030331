@@ -8,12 +8,12 @@ M.S. Data Science, New York University (2025–2027) · B.S. Mathematics (CS spe
 
 ## Open Source · SGLang
 
-Contributing to [SGLang-Omni](https://github.com/sgl-project/sglang-omni), SGLang's multimodal / speech serving runtime, since Nov 2026. So far: KV-cache reuse across realtime ASR refreshes and a scheduler fix for speculative decoding (both merged), plus streaming-ASR bug fixes and 24 GB GPU benchmarking.
+Contributing to [SGLang-Omni](https://github.com/sgl-project/sglang-omni), SGLang's multimodal / speech serving runtime, since Nov 2026. So far, three merged PRs — KV-cache reuse across realtime ASR refreshes, a scheduler fix for speculative decoding, and a context-budget fix for streaming Fun-ASR — plus 24 GB GPU benchmarking.
 
 Recent pull requests and issues (updated automatically):
 
 <!-- activity:start -->
-- PR · open · [sgl-project/sglang-omni#5228](https://github.com/sgl-project/sglang-omni/pull/5228) — [ASR Streaming][Fun-ASR] Fit realtime refreshes into the context instead of rejecting segments past ~20 s
+- PR · merged · [sgl-project/sglang-omni#5228](https://github.com/sgl-project/sglang-omni/pull/5228) — [ASR Streaming][Fun-ASR] Fit realtime refreshes into the context instead of rejecting segments past ~20 s
 - PR · merged · [sgl-project/sglang-omni#5222](https://github.com/sgl-project/sglang-omni/pull/5222) — [ASR Streaming][Qwen3-ASR] Reuse completed 8 s windows across realtime refreshes
 - PR · merged · [sgl-project/sglang-omni#4998](https://github.com/sgl-project/sglang-omni/pull/4998) — [Fix][Speculative] Leave the draft reserve when the KV pool caps a request
 - issue · open · [sgl-project/sglang-omni#4064](https://github.com/sgl-project/sglang-omni/issues/4064) — [Benchmark] MOSS-Transcribe-Diarize on a single RTX 4090 (24 GB)
