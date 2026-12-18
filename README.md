@@ -13,6 +13,7 @@ Contributing to [SGLang-Omni](https://github.com/sgl-project/sglang-omni), SGLan
 Recent pull requests and issues (updated automatically):
 
 <!-- activity:start -->
+- PR · open · [sgl-project/sglang-omni#5380](https://github.com/sgl-project/sglang-omni/pull/5380) — [Perf][MiniCPM-o] Optional CUDA graphs for the offline audio encoder
 - PR · merged · [sgl-project/sglang-omni#5228](https://github.com/sgl-project/sglang-omni/pull/5228) — [ASR Streaming][Fun-ASR] Fit realtime refreshes into the context instead of rejecting segments past ~20 s
 - PR · merged · [sgl-project/sglang-omni#5222](https://github.com/sgl-project/sglang-omni/pull/5222) — [ASR Streaming][Qwen3-ASR] Reuse completed 8 s windows across realtime refreshes
 - PR · merged · [sgl-project/sglang-omni#4998](https://github.com/sgl-project/sglang-omni/pull/4998) — [Fix][Speculative] Leave the draft reserve when the KV pool caps a request
