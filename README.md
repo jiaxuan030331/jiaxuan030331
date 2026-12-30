@@ -13,8 +13,9 @@ Contributing to [SGLang-Omni](https://github.com/sgl-project/sglang-omni), SGLan
 Recent pull requests and issues (updated automatically):
 
 <!-- activity:start -->
-- PR · open · [sgl-project/sglang-omni#6895](https://github.com/sgl-project/sglang-omni/pull/6895) — [Voxt][MLX] Keep Qwen3-ASR's weights in memory while the model is loaded
-- issue · open · [sgl-project/sglang-omni#6886](https://github.com/sgl-project/sglang-omni/issues/6886) — [Feature][Voxt] Keep the local speech model in memory while it is loaded
+- PR · open · [sgl-project/sglang-omni#7061](https://github.com/sgl-project/sglang-omni/pull/7061) — [Perf][MiniCPM-o] Replay MiniCPM-o 5.5 chat prefills from CUDA graphs
+- PR · merged · [sgl-project/sglang-omni#6895](https://github.com/sgl-project/sglang-omni/pull/6895) — [Voxt][MLX] Add a setting that keeps Qwen3-ASR's weights in memory while the model is loaded
+- issue · closed · [sgl-project/sglang-omni#6886](https://github.com/sgl-project/sglang-omni/issues/6886) — [Feature][Voxt] Keep the local speech model in memory while it is loaded
 - PR · merged · [sgl-project/sglang-omni#5653](https://github.com/sgl-project/sglang-omni/pull/5653) — [Fix][Voxt] Stop a long-press recording on release when Return also finishes it
 - PR · merged · [sgl-project/sglang-omni#5613](https://github.com/sgl-project/sglang-omni/pull/5613) — [Fix][SGLive] Keep the larger token limit for the screenshot executor with VISION_REASONING=none
 - PR · merged · [sgl-project/sglang-omni#5610](https://github.com/sgl-project/sglang-omni/pull/5610) — [SGLive] Turn the router's thinking off on DeepSeek's hosted API (EXECUTOR_REASONING)
@@ -22,7 +23,6 @@ Recent pull requests and issues (updated automatically):
 - PR · open · [sgl-project/sglang-omni#5380](https://github.com/sgl-project/sglang-omni/pull/5380) — [Perf][MiniCPM-o] CUDA graphs for the offline audio encoder
 - PR · merged · [sgl-project/sglang-omni#5228](https://github.com/sgl-project/sglang-omni/pull/5228) — [ASR Streaming][Fun-ASR] Fit realtime refreshes into the context instead of rejecting segments past ~20 s
 - PR · merged · [sgl-project/sglang-omni#5222](https://github.com/sgl-project/sglang-omni/pull/5222) — [ASR Streaming][Qwen3-ASR] Reuse completed 8 s windows across realtime refreshes
-- PR · merged · [sgl-project/sglang-omni#4998](https://github.com/sgl-project/sglang-omni/pull/4998) — [Fix][Speculative] Leave the draft reserve when the KV pool caps a request
 <!-- activity:end -->
 
 ## Experience
