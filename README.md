@@ -13,16 +13,16 @@ Contributing to [SGLang-Omni](https://github.com/sgl-project/sglang-omni), SGLan
 Recent pull requests and issues (updated automatically):
 
 <!-- activity:start -->
-- PR · open · [sgl-project/sglang-omni#7061](https://github.com/sgl-project/sglang-omni/pull/7061) — [Perf][MiniCPM-o] Replay MiniCPM-o 5.5 chat prefills from CUDA graphs
+- PR · open · [sgl-project/sglang-omni#7261](https://github.com/sgl-project/sglang-omni/pull/7261) — [Perf][MiniCPM-o] Reuse chat prefixes on the MiniCPM-o 5.5 hybrid backbone
+- PR · merged · [sgl-project/sglang-omni#7061](https://github.com/sgl-project/sglang-omni/pull/7061) — [Perf][MiniCPM-o] Replay MiniCPM-o 5.5 chat prefills from CUDA graphs
 - PR · merged · [sgl-project/sglang-omni#6895](https://github.com/sgl-project/sglang-omni/pull/6895) — [Voxt][MLX] Add a setting that keeps Qwen3-ASR's weights in memory while the model is loaded
 - issue · closed · [sgl-project/sglang-omni#6886](https://github.com/sgl-project/sglang-omni/issues/6886) — [Feature][Voxt] Keep the local speech model in memory while it is loaded
 - PR · merged · [sgl-project/sglang-omni#5653](https://github.com/sgl-project/sglang-omni/pull/5653) — [Fix][Voxt] Stop a long-press recording on release when Return also finishes it
 - PR · merged · [sgl-project/sglang-omni#5613](https://github.com/sgl-project/sglang-omni/pull/5613) — [Fix][SGLive] Keep the larger token limit for the screenshot executor with VISION_REASONING=none
 - PR · merged · [sgl-project/sglang-omni#5610](https://github.com/sgl-project/sglang-omni/pull/5610) — [SGLive] Turn the router's thinking off on DeepSeek's hosted API (EXECUTOR_REASONING)
 - PR · merged · [sgl-project/sglang-omni#5568](https://github.com/sgl-project/sglang-omni/pull/5568) — [SGLive] Add a Minesweeper test page with one provably safe cell at every step
-- PR · open · [sgl-project/sglang-omni#5380](https://github.com/sgl-project/sglang-omni/pull/5380) — [Perf][MiniCPM-o] CUDA graphs for the offline audio encoder
+- PR · merged · [sgl-project/sglang-omni#5380](https://github.com/sgl-project/sglang-omni/pull/5380) — [Perf][MiniCPM-o] CUDA graphs for the offline audio encoder
 - PR · merged · [sgl-project/sglang-omni#5228](https://github.com/sgl-project/sglang-omni/pull/5228) — [ASR Streaming][Fun-ASR] Fit realtime refreshes into the context instead of rejecting segments past ~20 s
-- PR · merged · [sgl-project/sglang-omni#5222](https://github.com/sgl-project/sglang-omni/pull/5222) — [ASR Streaming][Qwen3-ASR] Reuse completed 8 s windows across realtime refreshes
 <!-- activity:end -->
 
 ## Experience
